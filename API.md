@@ -2,6 +2,11 @@
 
 Cartes.io is built atop a powerful API. You can use this API to create maps and markers, as well as get up to date info.
 
+API base:
+```http
+https://cartes.io/
+```
+
 ## Use Cases
 
 There are many reasons to use the Gophish API. The most common use case is to gather report information for a given campaign, so that you can build custom reports in software you're most familiar with, such as Excel or Numbers.
