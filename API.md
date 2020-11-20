@@ -126,7 +126,7 @@ GET /api/maps/{map-id}/markers
 | :--- | :--- | :--- | :--- |
 | `show_expired` | `Boolean` | - | Show markers that have already expired |
 
-Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/incidents](https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/incidents):
+Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/markers](https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/markers):
 
 ```json
 [
