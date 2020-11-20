@@ -67,11 +67,11 @@ POST /api/maps
 
 | Parameter | Type | Rules | Required | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| `title` | `string` | Max: 191 | - | Show markers that have already expired |
-| `slug` | `string` | Max: 255 | - | Show markers that have already expired |
-| `description ` | `string` | - | - | Show markers that have already expired |
-| `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | Define the privacy level of the map |
-| `users_can_create_incidents ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | Define who can create markers. Note: "incidents" is not a typo here, it was the old name and will be updated in the future |
+| `title` | `string` | Max: 191 | - | The title of the map |
+| `slug` | `string` | Max: 255 | - | The map slug. Currently un-used |
+| `description ` | `string` | - | - | The description of the map and its purpose |
+| `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | The privacy level of the map |
+| `users_can_create_incidents ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | The setting that defines who can create markers. Note: "incidents" is not a typo here, it was the old name and will be updated in the future |
 
 #### Get a single map
 
