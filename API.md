@@ -37,37 +37,9 @@ Regardless of the map settings, you can create markers if you have the map token
 
 When you create a marker via API, it will return the marker object with a token field. This token will only be returned once, and is required to edit or delete the resource you just created.
 
-### Other authorization info
+## Response Status Codes
 
-```http
-GET /api/campaigns/?api_key=12345678901234567890123456789012
-```
-
-| Parameter | Type | Description |
-| :--- | :--- | :--- |
-| `api_key` | `string` | **Required**. Your Gophish API key |
-
-## Responses
-
-Many API endpoints return the JSON representation of the resources created or edited. However, if an invalid request is submitted, or some other error occurs, Gophish returns a JSON response in the following format:
-
-```javascript
-{
-  "message" : string,
-  "success" : bool,
-  "data"    : string
-}
-```
-
-The `message` attribute contains a message commonly used to indicate errors or, in the case of deleting a resource, success that the resource was properly deleted.
-
-The `success` attribute describes if the transaction was successful or not.
-
-The `data` attribute contains any other metadata associated with the response. This will be an escaped string containing JSON data.
-
-## Status Codes
-
-Gophish returns the following status codes in its API:
+Cartes.io returns the following status codes in its API:
 
 | Status Code | Description |
 | :--- | :--- |
