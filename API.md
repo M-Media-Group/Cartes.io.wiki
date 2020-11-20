@@ -104,3 +104,43 @@ Parameters to pass:
 ```http
 GET /api/maps/{map-id}
 ```
+
+#### Edit a single map
+
+```http
+PUT /api/maps/{map-id}
+```
+
+#### Delete a single map
+
+```http
+DELETE /api/maps/{map-id}
+```
+
+### Markers
+
+#### Get all markers on a map
+
+```http
+GET /api/maps/{map-id}/markers
+```
+
+#### Create a marker on a map
+
+```http
+POST /api/maps/{map-id}/markers
+```
+
+#### Get a single marker on a map
+
+N/A
+
+#### Edit a marker on a map
+
+N/A
+
+#### Delete a marker on a map
+
+```http
+DELETE /api/maps/{map-id}/markers/{marker-id}
+```
