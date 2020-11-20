@@ -49,17 +49,17 @@ Cartes.io returns the following status codes in its API:
 | 404 | `NOT FOUND` |
 | 500 | `INTERNAL SERVER ERROR` |
 
-## Endpoints
+# Endpoints
 
-### Maps
+## Maps
 
-#### Get all public maps
+### Get all public maps
 
 ```http
 GET /api/maps
 ```
 
-#### Create a map
+### Create a map
 
 ```http
 POST /api/maps
@@ -73,7 +73,7 @@ POST /api/maps
 | `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | The privacy level of the map |
 | `users_can_create_incidents ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | The setting that defines who can create markers. Note: "incidents" is not a typo here, it was the old name and will be updated in the future |
 
-#### Get a single map
+### Get a single map
 
 ```http
 GET /api/maps/{map-uuid}
@@ -102,21 +102,21 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 }
 ```
 
-#### Edit a single map
+### Edit a single map
 
 ```http
 PUT /api/maps/{map-id}
 ```
 
-#### Delete a single map
+### Delete a single map
 
 ```http
 DELETE /api/maps/{map-id}
 ```
 
-### Markers
+## Markers
 
-#### Get all markers on a map
+### Get all markers on a map
 
 ```http
 GET /api/maps/{map-id}/markers
@@ -154,21 +154,21 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 ]
 ```
 
-#### Create a marker on a map
+### Create a marker on a map
 
 ```http
 POST /api/maps/{map-id}/markers
 ```
 
-#### Get a single marker on a map
+### Get a single marker on a map
 
 N/A
 
-#### Edit a marker on a map
+### Edit a marker on a map
 
 N/A
 
-#### Delete a marker on a map
+### Delete a marker on a map
 
 ```http
 DELETE /api/maps/{map-id}/markers/{marker-id}
