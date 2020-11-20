@@ -65,21 +65,41 @@ GET /api/maps
 POST /api/maps
 ```
 
-Parameters to pass:
-```json
-{
-  "title": "nullable|string|max:191",
-  "slug": "nullable|string|max:255",
-  "description": "nullable|string",
-  "privacy": "nullable|in:public,unlisted,private",
-  "users_can_create_incidents": "nullable|in:yes,only_logged_in,no"
-}
-```
+| Parameter | Type | Rules | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `title` | `string` | Max: 191 | - | Show markers that have already expired |
+| `slug` | `string` | Max: 255 | - | Show markers that have already expired |
+| `description ` | `string` | - | - | Show markers that have already expired |
+| `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | Define the privacy level of the map |
+| `users_can_create_incidents ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | Define who can create markers. Note: "incidents" is not a typo here, it was the old name and will be updated in the future |
 
 #### Get a single map
 
 ```http
-GET /api/maps/{map-id}
+GET /api/maps/{map-uuid}
+```
+
+Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec](https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec):
+```json
+{
+  "slug": "048eebe4-8dac-46e2-a947-50b6b8062fec",
+  "title": "Demo map",
+  "description": "This map is a demo map, meant to help you try out this website. You can create markers here willy-nilly, but please behave. Information on this map is not real or accurate.",
+  "privacy": "public",
+  "users_can_create_incidents": "yes",
+  "options": null,
+  "uuid": "048eebe4-8dac-46e2-a947-50b6b8062fec",
+  "created_at": "2020-05-03T15:24:48+02:00",
+  "updated_at": "2020-11-20T01:59:58+01:00",
+  "categories": [
+    {
+      "id": 13,
+      "name": "Wind turbine",
+      "icon": "/images/marker-01.svg",
+      "incidents_count": 1
+    }
+  ]
+}
 ```
 
 #### Edit a single map
@@ -100,6 +120,38 @@ DELETE /api/maps/{map-id}
 
 ```http
 GET /api/maps/{map-id}/markers
+```
+
+| Parameter | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `show_expired` | `Boolean` | - | Show markers that have already expired |
+
+Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/incidents](https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/incidents):
+
+```json
+[
+  {
+    "id": 108,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        45.691931857983,
+        10.72265625
+      ]
+    },
+    "category_id": 6,
+    "created_at": "2020-05-03T15:25:52+02:00",
+    "updated_at": "2020-05-03T15:25:52+02:00",
+    "description": null,
+    "expires_at": "2021-05-03T18:25:52+02:00",
+    "category": {
+      "id": 6,
+      "name": "Observation point",
+      "slug": "observation-point",
+      "icon": "/images/marker-01.svg"
+    }
+  }
+]
 ```
 
 #### Create a marker on a map
