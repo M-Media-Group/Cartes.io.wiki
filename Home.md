@@ -1,1 +1,1 @@
-Welcome to the Cartes.io wiki! Explore the API docs on the API page, or go directly to cartes.io to start creating.
+Welcome to the Cartes.io wiki! Explore the [API docs](https://github.com/M-Media-Group/Cartes.io/wiki/API) or go directly to cartes.io to start creating.
