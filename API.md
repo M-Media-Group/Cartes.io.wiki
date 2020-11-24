@@ -175,7 +175,7 @@ N/A
 ### Edit a marker on a map
 
 ```http
-PUT /api/maps/{map-id}/markers
+PUT /api/maps/{map-id}/markers/{marker-id}
 ```
 
 | Parameter | Type | Rules | Required | Description |
