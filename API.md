@@ -165,7 +165,7 @@ POST /api/maps/{map-id}/markers
 | `category` | `int` | Exists in categories | Only if `category_name` is not present | If you know the category ID that you want to use, pass it with this parameter. Otherwise, use `category_name` |
 | `lat` | `numeric` | Between: -90,90 | Yes | The lat position of the marker |
 | `lng` | `numeric ` | Between: -180,180 | Yes | The lng position of the marker |
-| `description` | `string ` | Max: 191 | Yes | A description associated with the marker |
+| `description` | `string ` | Max: 191 | - | A description associated with the marker |
 | `category_name` | `string` | Min: 3, Max: 32 | Only if `category` is not present | If you don't know the category ID you want to use or you want to create a new category, pass this parameter |
 
 ### Get a single marker on a map
