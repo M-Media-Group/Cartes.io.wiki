@@ -174,7 +174,13 @@ N/A
 
 ### Edit a marker on a map
 
-N/A
+```http
+PUT /api/maps/{map-id}/markers
+```
+
+| Parameter | Type | Rules | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `description` | `string ` | Max: 191 | - | A description associated with the marker |
 
 ### Delete a marker on a map
 
