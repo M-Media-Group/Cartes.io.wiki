@@ -71,7 +71,7 @@ POST /api/maps
 | `slug` | `string` | Max: 255 | - | The map slug. Currently un-used |
 | `description ` | `string` | - | - | The description of the map and its purpose |
 | `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | The privacy level of the map |
-| `users_can_create_incidents ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | The setting that defines who can create markers. Note: "incidents" is not a typo here, it was the old name and will be updated in the future |
+| `users_can_create_markers ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | The setting that defines who can create markers |
 
 ### Get a single map
 
@@ -86,7 +86,7 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
   "title": "Demo map",
   "description": "This map is a demo map, meant to help you try out this website. You can create markers here willy-nilly, but please behave. Information on this map is not real or accurate.",
   "privacy": "public",
-  "users_can_create_incidents": "yes",
+  "users_can_create_markers": "yes",
   "options": null,
   "uuid": "048eebe4-8dac-46e2-a947-50b6b8062fec",
   "created_at": "2020-05-03T15:24:48+02:00",
@@ -96,7 +96,7 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
       "id": 13,
       "name": "Wind turbine",
       "icon": "/images/marker-01.svg",
-      "incidents_count": 1
+      "markers_count": 1
     }
   ]
 }
