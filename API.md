@@ -142,7 +142,7 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
     "category_id": 6,
     "created_at": "2020-05-03T15:25:52+02:00",
     "updated_at": "2020-05-03T15:25:52+02:00",
-    "description": null,
+    "description": "Great views from this watch-tower",
     "expires_at": "2021-05-03T18:25:52+02:00",
     "category": {
       "id": 6,
@@ -187,3 +187,9 @@ PUT /api/maps/{map-id}/markers/{marker-id}
 ```http
 DELETE /api/maps/{map-id}/markers/{marker-id}
 ```
+
+## Attribution and use policy
+
+In any application you make that uses this API, you must attribute Cartes.io in a clear and visible manner. Additionally, if showing category icons, you must attribute Icons8, the icon provider.
+
+Additionally, you must respect the map privacy options. If the `privacy` is set to `unlisted` or `private`, you may not include the map data in indexes, return the data on search pages, or make them public in any manner that compromises the integrity of the `privacy` setting.
