@@ -188,6 +188,26 @@ PUT /api/maps/{map-id}/markers/{marker-id}
 DELETE /api/maps/{map-id}/markers/{marker-id}
 ```
 
+### Create markers in bulk
+
+```http
+POST /api/maps/{map-id}/markers/bulk
+```
+Provide an array of `markers`. This array should contain marker objects with the following formatting/rules:
+
+| Parameter | Type | Rules | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `category` | `int` | Exists in categories | Only if `category_name` is not present | If you know the category ID that you want to use, pass it with this parameter. Otherwise, use `category_name` |
+| `lat` | `numeric` | Between: -90,90 | Yes | The lat position of the marker |
+| `lng` | `numeric ` | Between: -180,180 | Yes | The lng position of the marker |
+| `description` | `string ` | Max: 191 | - | A description associated with the marker |
+| `category_name` | `string` | Min: 3, Max: 32 | Only if `category` is not present | If you don't know the category ID you want to use or you want to create a new category, pass this parameter |
+| `created_at` | `timestamp` | - | - | When the marker was created |
+| `updated_at` | `timestamp` | - | - | When the marker was updated |
+| `expires_at` | `timestamp` | - | - | When the marker expired |
+
+To post markers in bulk, you must create a personal access token in your account settings, and be approved to create markers in bulk. To request approval to use this endpoint, email us.
+
 ## Attribution and use policy
 
 In any application you make that uses this API, you must attribute Cartes.io in a clear and visible manner. Additionally, if showing category icons, you must attribute Icons8, the icon provider.
