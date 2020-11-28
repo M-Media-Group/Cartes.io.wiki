@@ -182,6 +182,16 @@ PUT /api/maps/{map-id}/markers/{marker-id}
 | :--- | :--- | :--- | :--- | :--- |
 | `description` | `string ` | Max: 191 | - | A description associated with the marker |
 
+### Mark a marker as spam
+
+```http
+PUT /api/maps/{map-id}/markers/{marker-id}
+```
+
+| Parameter | Type | Rules | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `is_spam` | `boolean ` | - | - | Whether or not the marker is spam |
+
 ### Delete a marker on a map
 
 ```http
