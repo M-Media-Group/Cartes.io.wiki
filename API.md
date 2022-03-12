@@ -102,6 +102,12 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 }
 ```
 
+### Get related public maps
+
+```http
+GET /api/maps/{map-uuid}/related
+```
+
 ### Edit a single map
 
 ```http
@@ -217,6 +223,36 @@ Provide an array of `markers`. This array should contain marker objects with the
 | `expires_at` | `timestamp` | - | - | When the marker expired |
 
 To post markers in bulk, you must create a personal access token in your account settings, and be approved to create markers in bulk. To request approval to use this endpoint, email us.
+
+## Categories
+
+### Get all categories
+
+```http
+GET /api/categories
+```
+
+### Create a map
+
+Create categories while creating new markers.
+
+### Get a single category
+
+N/A
+
+### Get related categories
+
+```http
+GET /api/categories/{category-id}/related
+```
+
+### Edit a single category
+
+N/A
+
+### Delete a single category
+
+N/A
 
 ## Attribution and use policy
 
