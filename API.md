@@ -111,13 +111,13 @@ GET /api/maps/{map-uuid}/related
 ### Edit a single map
 
 ```http
-PUT /api/maps/{map-id}
+PUT /api/maps/{map-uuid}
 ```
 
 ### Delete a single map
 
 ```http
-DELETE /api/maps/{map-id}
+DELETE /api/maps/{map-uuid}
 ```
 
 ## Markers
@@ -125,7 +125,7 @@ DELETE /api/maps/{map-id}
 ### Get all markers on a map
 
 ```http
-GET /api/maps/{map-id}/markers
+GET /api/maps/{map-uuid}/markers
 ```
 
 | Parameter | Type | Required | Description |
@@ -163,7 +163,7 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 ### Create a marker on a map
 
 ```http
-POST /api/maps/{map-id}/markers
+POST /api/maps/{map-uuid}/markers
 ```
 
 | Parameter | Type | Rules | Required | Description |
@@ -181,7 +181,7 @@ N/A
 ### Edit a marker on a map
 
 ```http
-PUT /api/maps/{map-id}/markers/{marker-id}
+PUT /api/maps/{map-uuid}/markers/{marker-id}
 ```
 
 | Parameter | Type | Rules | Required | Description |
@@ -191,7 +191,7 @@ PUT /api/maps/{map-id}/markers/{marker-id}
 ### Mark a marker as spam
 
 ```http
-PUT /api/maps/{map-id}/markers/{marker-id}
+PUT /api/maps/{map-uuid}/markers/{marker-id}
 ```
 
 | Parameter | Type | Rules | Required | Description |
@@ -201,13 +201,13 @@ PUT /api/maps/{map-id}/markers/{marker-id}
 ### Delete a marker on a map
 
 ```http
-DELETE /api/maps/{map-id}/markers/{marker-id}
+DELETE /api/maps/{map-uuid}/markers/{marker-id}
 ```
 
 ### Create markers in bulk
 
 ```http
-POST /api/maps/{map-id}/markers/bulk
+POST /api/maps/{map-uuid}/markers/bulk
 ```
 Provide an array of `markers`. This array should contain marker objects with the following formatting/rules:
 
@@ -232,7 +232,7 @@ To post markers in bulk, you must create a personal access token in your account
 GET /api/categories
 ```
 
-### Create a map
+### Create a category
 
 Create categories while creating new markers.
 
