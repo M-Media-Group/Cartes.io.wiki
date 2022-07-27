@@ -7,6 +7,8 @@ API base:
 https://cartes.io/
 ```
 
+Note: to get back a response in JSON - you must pass the `Accept: application/json` header.
+
 ## Use Cases
 
 There are many reasons to use the API. You can create maps and markers for anything, and integrate it wherever you'd like (as long as it's all legal).
