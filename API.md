@@ -9,6 +9,8 @@ https://cartes.io/
 
 Note: to get back a response in JSON - you must pass the `Accept: application/json` header.
 
+[Try in Postman!](https://www.postman.com/cartes-io/workspace/cartes-io-api/documentation/1513231-878108cf-8607-4f3f-b4ca-a765aa88373a)
+
 ## Use Cases
 
 There are many reasons to use the API. You can create maps and markers for anything, and integrate it wherever you'd like (as long as it's all legal).
