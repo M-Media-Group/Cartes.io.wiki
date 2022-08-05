@@ -63,6 +63,32 @@ Cartes.io returns the following status codes in its API:
 GET /api/maps
 ```
 
+#### Optional query parameters
+
+##### ids
+Fetch only the maps with the corresponding IDs. Note, the maps must be public or unlisted.
+```http
+GET /api/maps?ids[]=048eebe4-8dac-46e2-a947-50b6b8062fec
+```
+
+##### category_ids
+Get the public maps that contain the listed category ids.
+```http
+GET /api/maps?category_ids[]=1
+```
+
+##### withMine
+Get the maps including the current users maps. Note: requires a valid API token associated to a user to be passed.
+```http
+GET /api/maps?withMine=true
+```
+
+##### orderBy
+Order the results by the field, in descending order.
+```http
+GET /api/maps?orderBy=markers_count
+```
+
 ### Create a map
 
 ```http
@@ -257,6 +283,14 @@ N/A
 ### Delete a single category
 
 N/A
+
+## User
+The following endpoints require authentication with a valid API token.
+
+### Get yourself
+```http
+GET /api/user
+```
 
 ## Attribution and use policy
 
