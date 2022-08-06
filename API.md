@@ -150,6 +150,22 @@ PUT /api/maps/{map-uuid}
 DELETE /api/maps/{map-uuid}
 ```
 
+### Claim a map
+
+If you have a `map_token` and would like to associate a map with your user account on Cartes.io, you can use this endpoint. You must also pass an API authentication token to use this endpoint.
+
+```http
+POST /api/maps/{map-uuid}/claim
+```
+
+### Un-claim a map
+
+If your map is associated to your Cartes.io account and you'd like to make it anonymous, you can use this endpoint. A valid API token is required to use this endpoint.
+
+```http
+DELETE /api/maps/{map-uuid}/claim
+```
+
 ## Markers
 
 ### Get all markers on a map
