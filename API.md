@@ -63,12 +63,6 @@ Cartes.io returns the following status codes in its API:
 GET /api/maps
 ```
 
-### Search all public maps
-
-```http
-GET /api/maps/search?q=xxx
-```
-
 #### Optional query parameters
 
 ##### ids
@@ -93,6 +87,12 @@ GET /api/maps?withMine=true
 Order the results by the field, in descending order.
 ```http
 GET /api/maps?orderBy=markers_count
+```
+
+### Search all public maps
+
+```http
+GET /api/maps/search?q=xxx
 ```
 
 ### Create a map
