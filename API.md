@@ -63,6 +63,12 @@ Cartes.io returns the following status codes in its API:
 GET /api/maps
 ```
 
+### Search all public maps
+
+```http
+GET /api/maps/search?q=xxx
+```
+
 #### Optional query parameters
 
 ##### ids
@@ -276,6 +282,12 @@ To post markers in bulk, you must create a personal access token in your account
 
 ```http
 GET /api/categories
+```
+
+### Search all categories
+
+```http
+GET /api/categories/search?q=xxx
 ```
 
 ### Create a category
