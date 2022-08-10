@@ -83,6 +83,14 @@ Get the maps including the current users maps. Note: requires a valid API token 
 GET /api/maps?withMine=true
 ```
 
+#### with[]
+You can expand `markers, markers.category, activeMarkers, activeMarkers.category, publicContributors, categories, activeCategories, related, user` in the response.
+```http
+GET /api/maps?with[]=markers
+```
+
+Note that expanding `user` will only return a user if that user is you (when passing an API token) or when the user has their profile set to public.
+
 ##### orderBy
 Order the results by the field, in descending order.
 ```http
