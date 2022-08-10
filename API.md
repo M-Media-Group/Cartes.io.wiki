@@ -97,6 +97,13 @@ Order the results by the field, in descending order.
 GET /api/maps?orderBy=markers_count
 ```
 
+##### query
+You can write simple queries to filter the results. It is loosely based on Stripes query parameter: https://stripe.com/docs/search#search-syntax. Note that in this version, you should not wrap strings or values in quotes.
+
+```http
+GET /api/maps?query=markers.category.name~shark
+```
+
 ### Search all public maps
 
 ```http
