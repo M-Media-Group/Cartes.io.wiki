@@ -83,7 +83,7 @@ Get the maps including the current users maps. Note: requires a valid API token 
 GET /api/maps?withMine=true
 ```
 
-#### with[]
+##### with[]
 You can expand `markers, markers.category, activeMarkers, activeMarkers.category, publicContributors, categories, activeCategories, related, user` in the response.
 ```http
 GET /api/maps?with[]=markers
