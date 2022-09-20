@@ -14,7 +14,7 @@ To embed the demo map for example, you'd use the following code.
 ```
 
 ## postMessage events
-You can listen to postMessage events emitted when embedding the app (app.cartes.io) using iFrames. Each event is an object, containing type (see below), and the data.
+You can listen to postMessage events emitted when embedding a map using iFrames. Each event is an object, containing the event type (see below), and the data.
 
 For security reasons, you should always verify that the origin is "https://app.cartes.io".
 
