@@ -33,7 +33,7 @@ Read more about using postMessage here: https://developer.mozilla.org/en-US/docs
 Emitted when the map settings are updated. The `map` object will be available in the `data` key.
 
 ### deleted_map
-Emitted when the map is deleted. The `marker` object will be available in the `data` key.
+Emitted when the map is deleted. The `map` object will be available in the `data` key.
 
 ### created_marker
 Emitted when a marker is created. The `marker` object will be available in the `data` key.
