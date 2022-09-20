@@ -1,5 +1,3 @@
-# iFrame
-
 ## Usage
 You can use an iFrame to embed any public or unlisted map on your website. To do so, create an iFrame and set the source to `https://app.cartes.io/maps/{your-map-id}/embed?type=map`.
 
