@@ -17,16 +17,16 @@ To embed the demo map for example, you'd use the following code.
 You can listen to message events emitted when embedding the app (app.cartes.io) using iFrames. Each event is an object, containing type (see below), and the data.
 
 ### created_map
-Emitted when a map is created.
+Emitted when a map is created. The `map` object will be available in the `data` key.
 
 ### updated_map
-Emitted when the map settings are updated.
+Emitted when the map settings are updated. The `map` object will be available in the `data` key.
 
 ### deleted_map
-Emitted when the map is deleted.
+Emitted when the map is deleted. The `marker` object will be available in the `data` key.
 
 ### created_marker
-Emitted when a marker is created.
+Emitted when a marker is created. The `marker` object will be available in the `data` key.
 
 ### deleted_marker
-Emitted when a marker is deleted.
+Emitted when a marker is deleted. The `marker` object will be available in the `data` key.
