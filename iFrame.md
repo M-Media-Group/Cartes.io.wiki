@@ -16,7 +16,20 @@ To embed the demo map for example, you'd use the following code.
 ## postMessage events
 You can listen to postMessage events emitted when embedding the app (app.cartes.io) using iFrames. Each event is an object, containing type (see below), and the data.
 
-Read more about using postMessage here: https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage.
+For security reasons, you should always verify that the origin is "https://app.cartes.io".
+
+See the example in JSFiddle: https://jsfiddle.net/cLpvtbej/2/
+
+```js
+window.addEventListener("message", (event) => {
+  if (event.origin !== "https://app.cartes.io") {
+    return;
+  }
+  console.log(event.data.type, event.data.data);
+}, false);
+```
+
+Read more about using postMessage here: https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage
 
 ### created_map
 Emitted when a map is created. The `map` object will be available in the `data` key.
