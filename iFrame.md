@@ -29,9 +29,6 @@ window.addEventListener("message", (event) => {
 
 Read more about using postMessage here: https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage
 
-### created_map
-Emitted when a map is created. The `map` object will be available in the `data` key.
-
 ### updated_map
 Emitted when the map settings are updated. The `map` object will be available in the `data` key.
 
