@@ -53,7 +53,16 @@ Cartes.io returns the following status codes in its API:
 | 401 | `UNAUTHENTICATED` |
 | 403 | `UNAUTHORISED` |
 | 404 | `NOT FOUND` |
+| 429 | `TOO MANY REQUESTS` |
 | 500 | `INTERNAL SERVER ERROR` |
+
+
+## Rate limits
+Endpoints for creating resources are rate limited. If you make requests without being authenticated, those rate limits are much more restrictive and are both per-minute and per-day. When you make requests as an authenticated user with your access token, there are no daily limits and the per-minute ones are more permissive.
+
+You can look at the response headers `X-RateLimit-Limit` and `X-RateLimit-Remaining` to determine how many more requests you can make in the given timeframe.
+
+When you exceed the amount of requests allowed, you will receive a `429` response code with a header `Retry-After: 893`, where the number represents how many seconds are left before you can retry the request.
 
 # Endpoints
 
