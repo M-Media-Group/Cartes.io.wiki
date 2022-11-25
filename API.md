@@ -62,7 +62,7 @@ Endpoints for creating resources are rate limited. If you make requests without 
 
 You can look at the response headers `X-RateLimit-Limit` and `X-RateLimit-Remaining` to determine how many more requests you can make in the given timeframe.
 
-When you exceed the amount of requests allowed, you will receive a `429` response code with a header `Retry-After: 893`, where the number represents how many seconds are left before you can retry the request.
+When you exceed the amount of requests allowed, you will receive a `429` response code with a header `Retry-After`, where the number represents how many seconds are left before you can retry the request.
 
 # Endpoints
 
