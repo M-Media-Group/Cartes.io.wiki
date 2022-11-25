@@ -126,6 +126,8 @@ POST /api/maps
 | `privacy` | `string` | Must be one of: `public`, `unlisted`, `private` | - | The privacy level of the map |
 | `users_can_create_markers ` | `string` | Must be one of: `yes`, `no`, `only_logged_in` | - | The setting that defines who can create markers |
 
+Note: if you're unauthenticated, you will be limited as to how many maps you can create per day.
+
 ### Get a single map
 
 ```http
