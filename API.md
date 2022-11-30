@@ -95,7 +95,7 @@ GET /api/maps?withMine=true
 ```
 
 ##### with[]
-You can expand `markers, markers.category, activeMarkers, activeMarkers.category, publicContributors, categories, activeCategories, related, user` in the response.
+You can expand `markers, markers.category, markers.locations, activeMarkers, activeMarkers.category, activeMarkers.locations, publicContributors, categories, activeCategories, related, user` in the response.
 ```http
 GET /api/maps?with[]=markers
 ```
