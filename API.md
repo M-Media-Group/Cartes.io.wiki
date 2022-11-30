@@ -272,6 +272,12 @@ PUT /api/maps/{map-uuid}/markers/{marker-id}
 | Parameter | Type | Rules | Required | Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `description` | `string ` | Max: 191 | - | A description associated with the marker |
+| `lat` | `numeric` | Between: -90,90 | - | The lat position of the marker |
+| `lng` | `numeric ` | Between: -180,180 | - | The lng position of the marker |
+
+You should either pass a marker token or, if the marker is associated with your account, an API key.
+
+If you pass both the `lat` and `lng` attributes, a new marker location for the will be created.
 
 ### Mark a marker as spam
 
