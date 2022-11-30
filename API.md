@@ -283,6 +283,8 @@ PUT /api/maps/{map-uuid}/markers/{marker-id}
 | :--- | :--- | :--- | :--- | :--- |
 | `is_spam` | `boolean ` | - | - | Whether or not the marker is spam |
 
+Only the map owner can mark a marker as spam. You should either pass a map token or, if the map is associated with your account, an API key.
+
 ### Delete a marker on a map
 
 ```http
