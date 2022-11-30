@@ -277,7 +277,7 @@ PUT /api/maps/{map-uuid}/markers/{marker-id}
 
 You should either pass a marker token or, if the marker is associated with your account, an API key.
 
-If you pass both the `lat` and `lng` attributes, a new marker location for the will be created.
+If you pass both the `lat` and `lng` attributes, a new marker location will be created.
 
 ### Mark a marker as spam
 
