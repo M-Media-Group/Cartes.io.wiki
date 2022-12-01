@@ -274,6 +274,7 @@ PUT /api/maps/{map-uuid}/markers/{marker-id}
 | `description` | `string ` | Max: 191 | - | A description associated with the marker |
 | `lat` | `numeric` | Between: -90,90 | - | The lat position of the marker |
 | `lng` | `numeric ` | Between: -180,180 | - | The lng position of the marker |
+| `elevation` | `numeric` | Between: -90,90 | - | The elevation in meters of the new position. This parameter will only be applied if both `lat` and `lng` are also sent in the request. If `lat` and `lng` are passed but not this parameter, Cartes.io will compute the height above or below sea level for the given coordinates. |
 
 You should either pass a marker token or, if the marker is associated with your account, an API key.
 
