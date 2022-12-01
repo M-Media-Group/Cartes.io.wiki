@@ -168,6 +168,8 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 }
 ```
 
+Keep in mind that our frontend SPA supports Markdown in the `description` field, so when developing your own applications you may need to parse that.
+
 ### Get related public maps
 
 ```http
