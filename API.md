@@ -263,6 +263,12 @@ Note: if you're unauthenticated, you will be limited as to how many markers you 
 
 N/A
 
+### Get all locations for a single marker
+
+```http
+GET /api/maps/{map-uuid}/markers/{marker-id}/locations
+```
+
 ### Edit a marker on a map
 
 ```http
