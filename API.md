@@ -260,6 +260,8 @@ POST /api/maps/{map-uuid}/markers
 
 Note: if you're unauthenticated, you will be limited as to how many markers you can create per day.
 
+The optional `zoom` parameter helps determine how precise the marker should be. Have a look at [this table](https://nominatim.org/release-docs/latest/api/Reverse/#result-limitation) to determine the precision levels.
+
 ### Get a single marker on a map
 
 N/A
