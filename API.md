@@ -259,6 +259,7 @@ POST /api/maps/{map-uuid}/markers
 | `elevation` | `numeric` | Between: -100000,100000 | - | The elevation in meters of the marker. If not passed, Cartes.io will at some point (up to a day) compute the height above or below sea level for the given location |
 | `description` | `string ` | Max: 191 | - | A description associated with the marker |
 | `category_name` | `string` | Min: 3, Max: 32 | Only if `category` is not present | If you don't know the category ID you want to use or you want to create a new category, pass this parameter |
+| `meta` | `array` | Max: 10 elements | - | Custom meta tags |
 
 Note: if you're unauthenticated, you will be limited as to how many markers you can create per day.
 
@@ -336,6 +337,7 @@ Provide an array of `markers`. This array should contain marker objects with the
 | `created_at` | `timestamp` | - | - | When the marker was created |
 | `updated_at` | `timestamp` | - | - | When the marker was updated |
 | `expires_at` | `timestamp` | - | - | When the marker expired |
+| `meta` | `array` | Max: 10 elements | - | Custom meta tags |
 
 To post markers in bulk, you must create a personal access token in your account settings and be approved to create markers in bulk. To request approval to use this endpoint, email us.
 
