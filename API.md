@@ -182,6 +182,8 @@ GET /api/maps/{map-uuid}/related
 PUT /api/maps/{map-uuid}
 ```
 
+To edit a map, you need to pass the `map_token` in the request. If the map is associated to your account you can pass an API key instead.
+
 ### Delete a single map
 
 ```http
