@@ -170,6 +170,16 @@ Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b80
 
 Keep in mind that our frontend SPA supports Markdown in the `description` field, so when developing your own applications you may need to parse that.
 
+### Get a maps static image
+
+Returns a rendered version of the map as an image.
+
+```http
+GET /api/maps/{map-uuid}/images/static
+```
+
+The generated images are cached for 24 hours on the server before being updated again.
+
 ### Get related public maps
 
 ```http
