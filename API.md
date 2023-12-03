@@ -178,7 +178,7 @@ Returns a rendered version of the map as an image.
 GET /api/maps/{map-uuid}/images/static
 ```
 
-The generated images are cached for 24 hours on the server before being updated again.
+The generated images are cached for 6 hours on the server before being updated again.
 
 ### Get related public maps
 
