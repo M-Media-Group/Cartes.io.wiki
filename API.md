@@ -180,6 +180,8 @@ GET /api/maps/{map-uuid}/images/static
 
 The generated images are cached for 6 hours on the server before being updated again.
 
+The generated map is center relative to the average of all markers, with a default zoom level of 5. You can change the zoom by passing a `zoom` query parameter with the value (2-19) you want.
+
 ### Get related public maps
 
 ```http
