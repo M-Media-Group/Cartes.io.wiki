@@ -274,7 +274,7 @@ POST /api/maps/{map-uuid}/markers
 | `heading` | `numeric` | Between: 0,359 | - | The heading that the marker is pointing |
 | `pitch` | `numeric` | Between: -90,90 | - | The pitch of the marker relative to the horizon |
 | `roll` | `numeric` | Between: -180,180 | - | The roll of the marker relative to the horizon |
-| `speed` | `numeric` | Between: -100000,100000 | - | The indicated speed of the marker. This is different than groundspeed, which should be computed between two or more `markerLocation`s |
+| `speed` | `numeric` | Between: -100000,100000 | - | The indicated speed of the marker in meters per second. This is different than groundspeed, which should be computed between two or more `markerLocation`s |
 | `description` | `string ` | Max: 191 | - | A description associated with the marker |
 | `category_name` | `string` | Min: 3, Max: 32 | Only if `category` is not present | If you don't know the category ID you want to use or you want to create a new category, pass this parameter |
 | `meta` | `array` or `json` | Max: 10 elements | - | Custom meta tags |
@@ -320,7 +320,7 @@ POST /api/maps/{map-uuid}/markers/{marker-id}/locations
 | `heading` | `numeric` | Between: 0,359 | - | The heading that the marker is pointing |
 | `pitch` | `numeric` | Between: -90,90 | - | The pitch of the marker relative to the horizon |
 | `roll` | `numeric` | Between: -180,180 | - | The roll of the marker relative to the horizon |
-| `speed` | `numeric` | Between: 0,100000 | - | The indicated speed of the marker. This is different than groundspeed, which should be computed between two or more `markerLocation`s |
+| `speed` | `numeric` | Between: 0,100000 | - | The indicated speed of the marker in meters per second. This is different than groundspeed, which should be computed between two or more `markerLocation`s |
 
 You should pass the marker `token` in the request. If the marker is associated with your account, you can pass an API key instead.
 
