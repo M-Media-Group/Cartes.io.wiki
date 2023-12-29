@@ -115,6 +115,9 @@ You can write simple queries to filter the results. It is loosely based on Strip
 GET /api/maps?query=markers.category.name~shark
 ```
 
+##### format
+When requesting markers with the `with` query parameter, you can also choose to pass `format=geojson` to return the markers in GeoJSON format.
+
 ### Search all public maps
 
 ```http
@@ -229,6 +232,7 @@ GET /api/maps/{map-uuid}/markers
 | Parameter | Type | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `show_expired` | `Boolean` | - | Show markers that have already expired |
+| `format` | `String` | - | Pass `geojson` to get back markers in GeoJSON format |
 
 Sample response from [https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/markers](https://cartes.io/api/maps/048eebe4-8dac-46e2-a947-50b6b8062fec/markers):
 
