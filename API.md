@@ -375,11 +375,9 @@ To post markers in bulk, you must create a personal access token in your account
 POST /api/maps/{map-uuid}/markers/file
 ```
 
-You can upload markers from a file using the endpoint above. The supported filetypes are:
-```
-- GPX
-- GeoJSON
-```
+| Parameter | Type | Rules | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `file` | `file` | One of filetype: GPX, GeoJSON | Yes | The file from which to extract markers from |
 
 To post markers in bulk via file, you must create a personal access token in your account settings and be approved to create markers in bulk. To request approval to use this endpoint, email us.
 
