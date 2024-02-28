@@ -1,3 +1,6 @@
+**The docs have moved to https://docs.cartes.io. You are currently looking at legacy docs**
+
+
 # Introduction
 
 Cartes.io is a platform that lets you create maps and markers for anything - and it's built atop a powerful API. You can use this API to create maps and markers, as well as get up to date info.
