@@ -1,3 +1,5 @@
+**The docs have moved to https://docs.cartes.io. You are currently looking at legacy docs**
+
 ## Usage
 You can use an iFrame to embed any public or unlisted map on your website. To do so, create an iFrame and set the source to `https://app.cartes.io/maps/{your-map-id}/embed?type=map`. Just like on the site, you can use `lat`, `lng`, and `zoom` in the URL query parameters to set the map to a specific position.
 
